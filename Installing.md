@@ -1,5 +1,15 @@
 Clippo needs macOS 14 or newer and runs on both Apple Silicon and Intel Macs.
 
+## With Homebrew
+
+```bash
+brew install --cask lorder19/tap/clippo
+```
+
+Then continue from step 3 below. To update later: `brew upgrade --cask clippo`.
+
+## By hand
+
 1. Download `Clippo.zip` from the [latest release](https://github.com/Lorder19/clippo/releases/latest).
 2. Unzip it and drag `Clippo.app` into your Applications folder. If you open it straight from Downloads, Clippo will offer to move itself, because login items and Accessibility break when an app runs from a temporary location.
 3. Open Clippo. macOS will say it can't verify the developer. That's because Clippo isn't signed with a paid Apple developer certificate yet.

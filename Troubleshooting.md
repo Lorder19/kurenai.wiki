@@ -19,3 +19,9 @@ On a MacBook with a notch, extra icons can hide behind it. Shortcuts still work.
 Download the zip again, unzip it with Finder (not a third party tool) and try once more.
 
 Still stuck? [Open an issue](https://github.com/Lorder19/clippo/issues/new/choose).
+
+## Remote desktop (Windows App, Parallels Client, Citrix, Horizon)
+
+Clippo knows these apps forward keys to a Windows machine. When one of them is in front, Clippo pastes with Ctrl+V instead of Cmd+V and waits a moment so the clipboard can reach the remote side first. Shift+Cmd+C sends Ctrl+C there and waits longer for the copied text to come back.
+
+Clipboard sharing has to be on in the connection settings (in Windows App: edit the PC > Devices & Audio > Clipboard). If pasting still brings the old text, the connection is slow to sync: paste again after a second.

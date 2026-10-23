@@ -14,7 +14,7 @@ Anything a password manager marks as secret. 1Password, Bitwarden, Apple Passwor
 
 ## Screen sharing
 
-Clippo marks its windows as private, so macOS screenshots skip them. Some newer recording and video call apps capture the screen in a way that ignores this, so if it matters, check with the app you use before sharing.
+Clippo marks its windows as private, so macOS screenshots skip them and they don't appear when you share your screen in Telegram. Some recording and video call apps capture the screen in a way that ignores this flag, so if it matters, check with the app you use.
 
 ## Network
 

@@ -12,4 +12,4 @@
 | ⇧⌘X | Empty the queue |
 | ⌘V | While the queue has items: paste the next one |
 
-All of these except ⌘V and the digits can be changed in Settings. Clippo won't let you take over system shortcuts like ⌘C, ⌘V, ⌘Z or ⌘Q.
+All of these except ⌘V and the digits can be changed in Settings. Kurenai won't let you take over system shortcuts like ⌘C, ⌘V, ⌘Z or ⌘Q.

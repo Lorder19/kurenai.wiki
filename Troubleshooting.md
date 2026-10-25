@@ -22,6 +22,6 @@ Still stuck? [Open an issue](https://github.com/Lorder19/kurenai/issues/new/choo
 
 ## Remote desktop (Windows App, Parallels Client, Citrix, Horizon)
 
-Kurenai knows these apps forward keys to a Windows machine. When one of them is in front, Kurenai pastes with Ctrl+V instead of Cmd+V and waits a moment so the clipboard can reach the remote side first. Shift+Cmd+C sends Ctrl+C there and waits longer for the copied text to come back.
+Remote desktop clients ignore modifier keys that don't come from a real keyboard, so Kurenai can't press Ctrl+V on the remote side for you. When one of these apps is in front, Kurenai puts the item on the clipboard and shows a short note: press Ctrl+V yourself. The paste queue works the same way: each Cmd+V puts the next item on the clipboard. Shift+Cmd+C waits up to 10 seconds for you to press Ctrl+C on the remote side, then splits what you copied into lines.
 
 Clipboard sharing has to be on in the connection settings (in Windows App: edit the PC > Devices & Audio > Clipboard). If pasting still brings the old text, the connection is slow to sync: paste again after a second.
